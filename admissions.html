@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Admissions — AH School</title>
+  <link rel="icon" href="logo.jpeg" type="image/jpeg" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span class="top-bar-badge">&#9733; Admissions Open 2026–27 (Playgroup to Matric — Boys &amp; Girls Wings, Khacha Khuh, Khanewal)</span>
+      <div class="top-bar-links">
+        <a href="index.html#campuses">Boys &amp; Girls Wings</a>
+        <a href="admissions-ur.html" lang="ur">اردو</a>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">
+        <img src="logo.jpeg" alt="AH School" width="42" height="47" />
+        <span>AH School</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="about.html">About Us</a>
+        <a href="index.html#academics">Programs</a>
+        <a href="index.html#campuses">Boys &amp; Girls Wings</a>
+        <a href="index.html#facilities">Facilities</a>
+        <a href="index.html#events">Events</a>
+        <a href="index.html#contact">Contact</a>
+        <a class="lang-pill" href="admissions-ur.html" lang="ur">اردو</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" style="padding: 2.75rem 0;">
+    <div class="container">
+      <span class="eyebrow">Academic Session 2026–27</span>
+      <h1 style="margin-bottom: 0.5rem;">Online Admission Application</h1>
+      <p class="hero-lead" style="margin-bottom: 0;">Complete the form below to apply for admission at AH School Main Branch, Khacha Khuh, Khanewal (Playgroup to Matric).</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container" id="content">
+      <div class="card" style="max-width: 42rem;">
+        <form id="admission-form"
+          data-error="Check every field and the consent box, then submit again."
+          data-ok="Application received and sent to ahschool512@gmail.com. Keep this reference number:"
+          data-back-href="index.html"
+          data-back-text="Back to home">
+          <label>
+            Select Wing (Main Branch — Khacha Khuh, Khanewal)
+            <select name="campus" required>
+              <option value="Boys Wing - Khacha Khuh, Khanewal">Boys Wing — Khacha Khuh, Khanewal</option>
+              <option value="Girls Wing - Khacha Khuh, Khanewal">Girls Wing — Khacha Khuh, Khanewal</option>
+            </select>
+          </label>
+
+          <label>
+            Student name
+            <input type="text" name="studentName" required />
+          </label>
+
+          <label>
+            Date of birth
+            <input type="date" name="dob" required />
+          </label>
+
+          <label>
+            Gender
+            <select name="gender" required>
+              <option value="0">Female</option>
+              <option value="1">Male</option>
+            </select>
+          </label>
+
+          <label>
+            Applying class
+            <select name="level" required>
+              <option value="0">Playgroup</option>
+              <option value="1">Nursery</option>
+              <option value="2">Kindergarten</option>
+              <option value="3">Primary (Grades 1–5)</option>
+              <option value="4">Middle (Grades 6–8)</option>
+              <option value="5">Matric (Grades 9–10)</option>
+            </select>
+          </label>
+
+          <label>
+            Previous school (optional)
+            <input type="text" name="previousSchool" />
+          </label>
+
+          <label>
+            Parent or guardian name
+            <input type="text" name="guardian" required />
+          </label>
+
+          <label>
+            Contact number
+            <input type="tel" name="phone" required />
+          </label>
+
+          <label>
+            Email
+            <input type="email" name="email" required />
+          </label>
+
+          <label>
+            Address
+            <input type="text" name="address" required />
+          </label>
+
+          <label class="check">
+            <input type="checkbox" name="consent" required />
+            I am the parent or guardian and agree to AH School using these details to process this application.
+          </label>
+
+          <p id="error-msg" class="error-msg" role="alert" hidden></p>
+          <button class="btn btn-primary" type="submit">Submit Admission Application</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-bottom" style="padding-top: 0;">
+        <span>&copy; 2026 AH School. All rights reserved.</span>
+        <span>ahschool512@gmail.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

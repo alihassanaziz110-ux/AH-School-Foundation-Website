@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>آن لائن داخلہ فارم — اے ایچ اسکول</title>
+  <link rel="icon" href="logo.jpeg" type="image/jpeg" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span class="top-bar-badge">&#9733; تعلیمی سیشن 2026–27 کے لیے داخلے جاری ہیں (پلے گروپ تا میٹرک — بوائز و گرلز ونگز، کچا کھوہ، خانیوال)</span>
+      <div class="top-bar-links">
+        <a href="ur.html#campuses">بوائز و گرلز ونگز</a>
+        <a href="admissions.html" lang="en">English</a>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav-bar">
+      <a class="brand" href="ur.html">
+        <img src="logo.jpeg" alt="اے ایچ اسکول" width="42" height="47" />
+        <span>اے ایچ اسکول</span>
+      </a>
+      <nav class="nav-links" aria-label="مرکزی مینو">
+        <a href="about-ur.html">ہمارے بارے میں</a>
+        <a href="ur.html#academics">پروگرام</a>
+        <a href="ur.html#campuses">بوائز و گرلز ونگز</a>
+        <a href="ur.html#facilities">سہولیات</a>
+        <a href="ur.html#events">تقریبات</a>
+        <a href="ur.html#contact">رابطہ</a>
+        <a class="lang-pill" href="admissions.html" lang="en">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" style="padding: 2.75rem 0;">
+    <div class="container">
+      <span class="eyebrow">تعلیمی سیشن 2026–27</span>
+      <h1 style="margin-bottom: 0.5rem;">آن لائن داخلہ درخواست</h1>
+      <p class="hero-lead" style="margin-bottom: 0;">اے ایچ اسکول مین برانچ کچا کھوہ، خانیوال (پلے گروپ تا میٹرک) میں داخلے کے لیے نیچے دیا گیا فارم مکمل کریں۔</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container" id="content">
+      <div class="card" style="max-width: 42rem;">
+        <form id="admission-form"
+          data-error="تمام خانے اور رضامندی کا خانہ چیک کر کے دوبارہ جمع کریں۔"
+          data-ok="درخواست موصول ہو کر ahschool512@gmail.com پر ارسال کر دی گئی ہے۔ یہ حوالہ نمبر محفوظ رکھیں:"
+          data-back-href="ur.html"
+          data-back-text="واپس صفحہ اول پر جائیں">
+          <label>
+            ونگ منتخب کریں (مین برانچ — کچا کھوہ، خانیوال)
+            <select name="campus" required>
+              <option value="Boys Wing - Khacha Khuh, Khanewal">بوائز ونگ — کچا کھوہ، خانیوال</option>
+              <option value="Girls Wing - Khacha Khuh, Khanewal">گرلز ونگ — کچا کھوہ، خانیوال</option>
+            </select>
+          </label>
+
+          <label>
+            طالب علم کا نام
+            <input type="text" name="studentName" required />
+          </label>
+
+          <label>
+            تاریخ پیدائش
+            <input type="date" name="dob" required />
+          </label>
+
+          <label>
+            جنس
+            <select name="gender" required>
+              <option value="0">لڑکی</option>
+              <option value="1">لڑکا</option>
+            </select>
+          </label>
+
+          <label>
+            مطلوبہ جماعت
+            <select name="level" required>
+              <option value="0">پلے گروپ</option>
+              <option value="1">نرسری</option>
+              <option value="2">کنڈرگارٹن</option>
+              <option value="3">پرائمری (جماعت ۱ تا ۵)</option>
+              <option value="4">مڈل (جماعت ۶ تا ۸)</option>
+              <option value="5">میٹرک (جماعت ۹ تا ۱۰)</option>
+            </select>
+          </label>
+
+          <label>
+            سابقہ اسکول (اختیاری)
+            <input type="text" name="previousSchool" />
+          </label>
+
+          <label>
+            والدین یا سرپرست کا نام
+            <input type="text" name="guardian" required />
+          </label>
+
+          <label>
+            رابطہ نمبر
+            <input type="tel" name="phone" required />
+          </label>
+
+          <label>
+            ای میل
+            <input type="email" name="email" required />
+          </label>
+
+          <label>
+            پتہ
+            <input type="text" name="address" required />
+          </label>
+
+          <label class="check">
+            <input type="checkbox" name="consent" required />
+            میں والدین یا سرپرست ہوں اور درخواست پر کارروائی کے لیے ان معلومات کے استعمال سے متفق ہوں۔
+          </label>
+
+          <p id="error-msg" class="error-msg" role="alert" hidden></p>
+          <button class="btn btn-primary" type="submit">درخواست جمع کروائیں</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-bottom" style="padding-top: 0;">
+        <span>&copy; 2026 اے ایچ اسکول۔ جملہ حقوق محفوظ ہیں۔</span>
+        <span dir="ltr">ahschool512@gmail.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
